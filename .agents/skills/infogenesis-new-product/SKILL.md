@@ -1,6 +1,6 @@
 ---
 name: infogenesis-new-product
-description: Start a complete digital product workflow from opportunity research to product files, landing page and marketing plan, with human approval gates.
+description: Create a complete digital product and its sales page, with focused research and human approval gates.
 ---
 
-Follow AGENTS.md, docs/WORKFLOWS.md and skills/new-product/SKILL.md. Initialize with scripts/infogenesis.py. Work autonomously on local drafts and stop at every required approval gate. Never publish, send or spend without explicit approval.
+Follow AGENTS.md, docs/WORKFLOWS.md and skills/new-product/SKILL.md. Initialize with scripts/infogenesis.py. Work autonomously on local product and sales-page drafts; stop at every required approval gate. Do not create marketing or promotion plans. Never publish, deploy or configure live payment services without separate explicit approval.
