@@ -1,0 +1,12 @@
+projects/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+playwright-report/
+test-results/
+.DS_Store
