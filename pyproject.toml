@@ -1,7 +1,7 @@
 [project]
 name = "infogenesis"
-version = "0.1.0"
-description = "Project and approval tooling for the InfoGenesis digital product studio"
+version = "0.2.0"
+description = "Product creation and sales-page workflow tooling"
 requires-python = ">=3.10"
 
 [tool.unittest]
