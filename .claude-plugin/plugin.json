@@ -1,0 +1,9 @@
+{
+  "name": "infogenesis",
+  "version": "0.1.0",
+  "description": "Human-approved digital product studio for research, product creation, PDFs, landing pages and marketing.",
+  "author": { "name": "Luiz Gustavo" },
+  "repository": "https://github.com/LGustavos/infogenesis",
+  "license": "MIT",
+  "keywords": ["digital-products", "ebooks", "workbooks", "marketing", "landing-pages"]
+}
