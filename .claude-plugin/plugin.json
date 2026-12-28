@@ -1,9 +1,9 @@
 {
   "name": "infogenesis",
-  "version": "0.1.0",
-  "description": "Human-approved digital product studio for research, product creation, PDFs, landing pages and marketing.",
+  "version": "0.2.0",
+  "description": "Human-approved digital product creation and sales-page studio for Claude Code and Codex.",
   "author": { "name": "Luiz Gustavo" },
   "repository": "https://github.com/LGustavos/infogenesis",
   "license": "MIT",
-  "keywords": ["digital-products", "ebooks", "workbooks", "marketing", "landing-pages"]
+  "keywords": ["digital-products", "ebooks", "spreadsheets", "pdf", "sales-pages"]
 }
