@@ -1,12 +1,12 @@
 # Roadmap
 
-## v0.1 foundation
-Claude Code plugin, Codex skills, core agents, workflows, local project CLI, approval records, project templates and CI checks.
+## v0.2 focused foundation
+Claude Code plugin, Codex Skills, product and sales-page agents, focused workflows, local project CLI, approval records, templates and CI checks.
 
-## v0.2 production depth
-Polished PDF themes, XLSX/DOCX generators, Playwright visual QA, specialized social/email/paid-media agents.
+## v0.3 production depth
+Polished PDF themes, reliable XLSX/DOCX generators, Playwright visual QA, richer product templates and reusable sales-page sections.
 
-## v0.3 optional integrations
-Canva/image-generation workflows, analytics imports, email/CRM connectors with send approval, checkout handoff without storing payment secrets.
+## v0.4 optional creation integrations
+Canva/image-generation workflows and additional document-export tools, preserving editable source files.
 
-Non-goals: hosted backend, autonomous ad spend, autonomous publication, fake testimonials or guaranteed revenue.
+Non-goals: marketing campaigns, social media, email marketing, paid traffic, funnels, launch management, hosted backend, autonomous publication or live payment processing.
