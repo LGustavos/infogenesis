@@ -43,10 +43,10 @@ def read_states(path):
     if not path.exists():
         return states
     for line in path.read_text(encoding="utf-8").splitlines():
-        m = re.match(r"^  ([a-z_]+):\\s*$", line)
+        m = re.match(r"^  ([a-z_]+):\s*$", line)
         if m:
             current = m.group(1)
-        m = re.match(r"^    status:\\s*([a-z_]+)", line)
+        m = re.match(r"^    status:\s*([a-z_]+)", line)
         if m and current:
             states[current] = m.group(1)
     return states
@@ -75,7 +75,7 @@ def approve(args):
         print("Missing decisions.yaml", file=sys.stderr)
         return 2
     text = path.read_text(encoding="utf-8")
-    pattern = re.compile(rf"(?ms)^  {re.escape(args.gate)}:\\n.*?(?=^  [a-z_]+:\\n|\\Z)")
+    pattern = re.compile(rf"(?ms)^  {re.escape(args.gate)}:\n.*?(?=^  [a-z_]+:\n|\\Z)")
     note = args.note.replace('"', "'")
     block = f"  {args.gate}:\n    status: {args.decision}\n    artifact: {args.artifact or 'null'}\n    note: \"{note}\"\n"
     if pattern.search(text):
