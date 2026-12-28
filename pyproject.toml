@@ -1,0 +1,8 @@
+[project]
+name = "infogenesis"
+version = "0.1.0"
+description = "Project and approval tooling for the InfoGenesis digital product studio"
+requires-python = ">=3.10"
+
+[tool.unittest]
+start-directory = "tests"
