@@ -1,37 +1,26 @@
 # Deliverable checklist
 
-## Research
+## Product discovery and definition
 - Briefing and assumptions
-- Market and audience analysis
-- Competitor comparison
-- Source ledger
-- Validation recommendation
+- Focused audience/problem research and source ledger
+- Approved product brief and outline
 
 ## Product
-- Approved product brief and outline
-- Editable manuscript
+- Editable manuscript/content source
 - Utility files with instructions and tests
-- Brand guidelines and cover direction
-- PDF and editable source files
-- Mockups or visual production briefs
+- Brand guidelines, cover and visual direction
+- PDF and other requested editable/export files
+- Mockups or visual production assets where useful
 
-## Sales
-- Approved offer and pricing rationale
-- Landing-page copy
-- Landing-page source code and setup guide
-- SEO metadata and CTA destination
+## Sales page
+- Approved offer definition and pricing assumptions
+- Sales-page copy and section structure
+- Responsive page source code and setup guide
+- SEO metadata and CTA destination (provided by user or clearly marked placeholder)
 - Build and browser QA report
-
-## Marketing
-- Go-to-market strategy
-- Funnel map
-- Content calendar and social scripts
-- Ad creative briefs and budget assumptions
-- Email drafts
-- Launch timeline and KPI plan
 
 ## Final handoff
 - File manifest
 - Quality report
 - Known limitations and checks not run
-- Publication checklist and approval status
+- Local publication/deployment instructions; no publication without separate approval
