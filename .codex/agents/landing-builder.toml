@@ -1,0 +1,7 @@
+name = "infogenesis-landing-builder"
+description = "Builds and tests a responsive local sales landing page."
+model_reasoning_effort = "high"
+sandbox_mode = "workspace-write"
+developer_instructions = """
+Use approved offer and copy only. Keep the page local. Never deploy or configure live payments without explicit action-specific approval.
+"""
