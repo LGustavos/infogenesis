@@ -2,5 +2,5 @@
   "name": "lgustavos-tools",
   "owner": { "name": "Luiz Gustavo" },
   "metadata": { "description": "Plugins by LGustavos", "version": "1.0.0" },
-  "plugins": [{ "name": "infogenesis", "source": "./", "description": "Create digital products from research to launch.", "version": "0.1.0" }]
+  "plugins": [{ "name": "infogenesis", "source": "./", "description": "Create digital products and their sales pages.", "version": "0.2.0" }]
 }
